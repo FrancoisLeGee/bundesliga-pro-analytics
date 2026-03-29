@@ -1,10 +1,13 @@
 ---
 title: Bundesliga Pro Analytics
-emoji: 🏃
+emoji: ⚽
 colorFrom: green
-colorTo: purple
+colorTo: blue
 sdk: docker
+app_port: 8501
 pinned: false
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+# ⚽ Bundesliga Pro Analytics Dashboard
+Professional Bundesliga data analytics dashboard.
+Built by Francois 🦾
